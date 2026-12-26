@@ -221,6 +221,21 @@
   .fig2 img{width:100%;height:300px;object-fit:cover;display:block;border-radius:20px;border:1px solid var(--line)}
   .fig2 figcaption{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:left}
 
+  /* ============ 实景案例 ============ */
+  .cases{background:var(--paper);border-top:1px solid var(--line)}
+  .case-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .case-card{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:0;transition:transform .25s,border-color .25s}
+  .case-card:hover{transform:translateY(-4px);border-color:var(--ink)}
+  .case-card .ph{aspect-ratio:4/3.2;overflow:hidden}
+  .case-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+  .case-card:hover img{transform:scale(1.05)}
+  .case-card .tx{padding:16px 18px 18px}
+  .case-card b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;color:var(--ink);letter-spacing:.02em;line-height:1.45}
+  .case-card small{display:block;font-size:12px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+  html[lang="en"] .case-card b{letter-spacing:0}
+  @media (max-width:1040px){.case-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:640px){.case-grid{grid-template-columns:1fr}}
+
   /* ============ 免费寄样（浅色版式） ============ */
   .sample{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .sample-in{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding:96px 0}
@@ -363,6 +378,20 @@
     .contact-list li{grid-template-columns:76px 1fr}
   }
 </style>
+<link rel="canonical" href="https://longshuotrade.com/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" as="image" href="assets/hero-floor.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shandong Longshuo International Trade Co., Ltd.">
+<meta property="og:title" content="Shandong Longshuo International Trade Co., Ltd. · One-stop Flooring Supplier">
+<meta property="og:description" content="Vinyl flooring, linoleum, sports &amp; dance flooring, homogeneous vinyl, LVT, artificial grass and accessories &mdash; 1.1 million m&sup2; in stock, 5,000+ dealers, custom colors &amp; specs.">
+<meta property="og:url" content="https://longshuotrade.com/">
+<meta property="og:image" content="https://longshuotrade.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Shandong Longshuo International Trade Co., Ltd.","alternateName":"山东龙硕国际贸易有限公司","url":"https://longshuotrade.com/","logo":"https://longshuotrade.com/assets/icon-180.png","image":"https://longshuotrade.com/assets/og.jpg","telephone":"+86-199-6397-9388","contactPoint":{"@type":"ContactPoint","telephone":"+86-199-6397-9388","contactType":"sales","availableLanguage":["en","zh-CN"]},"address":{"@type":"PostalAddress","streetAddress":"Wanshuolong PVC Flooring National Operations Center, Linyi High-tech Industrial Development Zone, Lanshan District","addressLocality":"Linyi","addressRegion":"Shandong","addressCountry":"CN"}}
+</script>
 </head>
 <body>
 
@@ -424,13 +453,13 @@
           <span class="hb-badge" data-en="In stock <b>1.1M m&sup2;</b>">常备库存 <b>110 万㎡</b></span>
         </div>
         <div class="grid6">
-          <div class="tile" style="--sw:#7e8b82"><img src="assets/cat-1.jpg" alt=""><b data-en="Vinyl<small>VINYL</small>">塑胶地板<small>VINYL</small></b></div>
-          <div class="tile" style="--sw:#b7ac97"><img src="assets/cat-2.jpg" alt=""><b data-en="Linoleum<small>LINOLEUM</small>">地板革<small>LINOLEUM</small></b></div>
-          <div class="tile" style="--sw:#a2583d"><img src="assets/cat-3.jpg" alt=""><b data-en="Sports &amp; Dance<small>SPORTS</small>">运动舞蹈<small>SPORTS</small></b></div>
-          <div class="tile" style="--sw:#cfc6af"><img src="assets/cat-4.jpg" alt=""><b data-en="Homogeneous<small>HOMOGENEOUS</small>">同质透心<small>HOMOGENEOUS</small></b></div>
-          <div class="tile" style="--sw:#4e5a55"><img src="assets/cat-5.jpg" alt=""><b data-en="LVT<small>LVT</small>">LVT 石塑<small>LVT</small></b></div>
-          <div class="tile" style="--sw:#8c7e67"><img src="assets/cat-6.jpg" alt=""><b data-en="Accessories<small>ACCESSORIES</small>">配套辅材<small>ACCESSORIES</small></b></div>
-          <div class="tile wide" style="--sw:#77895a"><img src="assets/cat-7.jpg" alt=""><b data-en="Artificial Grass &amp; Mats<small>TURF &amp; MATS</small>">草坪地垫<small>TURF &amp; MATS</small></b></div>
+          <div class="tile" style="--sw:#7e8b82"><img src="assets/cat-1.jpg" alt="塑胶地板实景"><b data-en="Vinyl<small>VINYL</small>">塑胶地板<small>VINYL</small></b></div>
+          <div class="tile" style="--sw:#b7ac97"><img src="assets/cat-2.jpg" alt="地板革实景"><b data-en="Linoleum<small>LINOLEUM</small>">地板革<small>LINOLEUM</small></b></div>
+          <div class="tile" style="--sw:#a2583d"><img src="assets/cat-3.jpg" alt="运动舞蹈地板实景"><b data-en="Sports &amp; Dance<small>SPORTS</small>">运动舞蹈<small>SPORTS</small></b></div>
+          <div class="tile" style="--sw:#cfc6af"><img src="assets/cat-4.jpg" alt="同质透心地板实景"><b data-en="Homogeneous<small>HOMOGENEOUS</small>">同质透心<small>HOMOGENEOUS</small></b></div>
+          <div class="tile" style="--sw:#4e5a55"><img src="assets/cat-5.jpg" alt="LVT 石塑地板实景"><b data-en="LVT<small>LVT</small>">LVT 石塑<small>LVT</small></b></div>
+          <div class="tile" style="--sw:#8c7e67"><img src="assets/cat-6.jpg" alt="配套辅材实景"><b data-en="Accessories<small>ACCESSORIES</small>">配套辅材<small>ACCESSORIES</small></b></div>
+          <div class="tile wide" style="--sw:#77895a"><img src="assets/cat-7.jpg" alt="草坪地垫实景"><b data-en="Artificial Grass &amp; Mats<small>TURF &amp; MATS</small>">草坪地垫<small>TURF &amp; MATS</small></b></div>
         </div>
         <div class="hb-foot">
           <span data-en="From main flooring to adhesives, <b>one order covers it all</b>">从主材到胶水辅料，<b>不用东奔西跑</b></span>
@@ -523,7 +552,7 @@
       </div>
 
       <div class="fig reveal">
-        <img src="assets/warehouse.jpg" alt="龙硕临沂仓库实拍：成排码放的 PVC 塑胶地板卷材" width="1200">
+        <img loading="lazy" decoding="async" src="assets/warehouse.jpg" alt="龙硕临沂仓库实拍：成排码放的 PVC 塑胶地板卷材" width="1200">
       </div>
       <p class="figcap reveal" data-en="Linyi warehouse, photo on site &middot; rows of PVC flooring rolls kept in stock">临沂仓库实拍 · 成排码放的 PVC 塑胶地板卷材常备现货</p>
     </div>
@@ -542,7 +571,7 @@
 
       <div class="prod-grid">
         <article class="card reveal" style="--sw:#7e8b82">
-          <div class="swatch"><img src="assets/cat-1.jpg" alt="塑胶地板 实景"><span class="no">01</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-1.jpg" alt="塑胶地板 实景"><span class="no">01</span></div>
           <div class="body">
             <span class="kind" data-en="Vinyl ／ Commercial">Vinyl ／ 商用工装</span>
             <h3 data-en="Vinyl Flooring">塑胶地板</h3>
@@ -552,7 +581,7 @@
         </article>
 
         <article class="card reveal d1" style="--sw:#b7ac97">
-          <div class="swatch"><img src="assets/cat-2.jpg" alt="地板革 实景"><span class="no">02</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-2.jpg" alt="地板革 实景"><span class="no">02</span></div>
           <div class="body">
             <span class="kind" data-en="Linoleum ／ Roll">Linoleum ／ 卷材</span>
             <h3 data-en="Linoleum">地板革</h3>
@@ -562,7 +591,7 @@
         </article>
 
         <article class="card reveal d2" style="--sw:#a2583d">
-          <div class="swatch"><img src="assets/cat-3.jpg" alt="运动舞蹈地板 实景"><span class="no">03</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-3.jpg" alt="运动舞蹈地板 实景"><span class="no">03</span></div>
           <div class="body">
             <span class="kind" data-en="Sports &amp; Dance ／ Sports">Sports &amp; Dance ／ 运动</span>
             <h3 data-en="Sports &amp; Dance Flooring">运动舞蹈地板</h3>
@@ -572,7 +601,7 @@
         </article>
 
         <article class="card reveal" style="--sw:#cfc6af">
-          <div class="swatch"><img src="assets/cat-4.jpg" alt="同质透心地板 实景"><span class="no">04</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-4.jpg" alt="同质透心地板 实景"><span class="no">04</span></div>
           <div class="body">
             <span class="kind" data-en="Homogeneous ／ Homogeneous vinyl">Homogeneous ／ 同质透心</span>
             <h3 data-en="Homogeneous Vinyl">同质透心地板</h3>
@@ -582,7 +611,7 @@
         </article>
 
         <article class="card reveal d1" style="--sw:#4e5a55">
-          <div class="swatch"><img src="assets/cat-5.jpg" alt="LVT 石塑地板 实景"><span class="no">05</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-5.jpg" alt="LVT 石塑地板 实景"><span class="no">05</span></div>
           <div class="body">
             <span class="kind" data-en="LVT ／ Stone-plastic click">LVT ／ 石塑锁扣</span>
             <h3 data-en="LVT Flooring">LVT 石塑地板</h3>
@@ -592,7 +621,7 @@
         </article>
 
         <article class="card reveal d2" style="--sw:#8c7e67">
-          <div class="swatch"><img src="assets/cat-6.jpg" alt="配套辅材 实景"><span class="no">06</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-6.jpg" alt="配套辅材 实景"><span class="no">06</span></div>
           <div class="body">
             <span class="kind" data-en="Accessories ／ Accessories">Accessories ／ 配套</span>
             <h3 data-en="Accessories">配套辅材</h3>
@@ -602,7 +631,7 @@
         </article>
 
         <article class="card wide reveal" style="--sw:#77895a">
-          <div class="swatch"><img src="assets/cat-7.jpg" alt="草坪地垫 实景"><span class="no">07</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-7.jpg" alt="草坪地垫 实景"><span class="no">07</span></div>
           <div class="body">
             <span class="kind" data-en="Turf ／ Turf &amp; mats">Turf ／ 草坪地垫</span>
             <h3 data-en="Artificial Grass &amp; Mats">草坪地垫</h3>
@@ -629,7 +658,7 @@
             <li data-en="Full accessory sets">辅材成套</li>
           </ul>
           <div class="custom-photo reveal">
-            <img src="assets/swatches.jpg" alt="地板色卡与材质样块，用于核对花色与厚度" width="800">
+            <img loading="lazy" decoding="async" src="assets/swatches.jpg" alt="地板色卡与材质样块，用于核对花色与厚度" width="800">
           </div>
           <p class="figcap reveal" style="text-align:left" data-en="Swatches first &mdash; feel the thickness, compare the color, then choose.">先寄样块，摸过厚度、比过颜色再定花色</p>
         </div>
@@ -721,12 +750,43 @@
 
       <div class="fig2 reveal">
         <figure>
-          <img src="assets/sports.jpg" alt="室内羽毛球馆绿色运动地胶场地" width="1200">
-          <figcaption data-en="Sports &middot; Dance ｜ Badminton, basketball and dance studio flooring (illustrative)">运动 · 舞蹈｜羽毛球、篮球、舞蹈教室等场地地胶（示意图）</figcaption>
+          <img loading="lazy" decoding="async" src="assets/sports.jpg" alt="健身房跑道区与器械区运动地胶实景" width="1200">
+          <figcaption data-en="Sports &middot; Fitness ｜ Gym track and free-weight area flooring (site reference)">运动 · 健身｜健身房跑道区、器械区地胶（实景参考）</figcaption>
         </figure>
         <figure>
-          <img src="assets/corridor.jpg" alt="现代办公走廊浅灰色 PVC 塑胶地板整张铺贴" width="1200">
-          <figcaption data-en="Office &middot; Commercial ｜ Corridors laid in one piece &mdash; one seam fewer, one risk fewer (illustrative)">办公 · 商业｜走廊整张铺贴，少一条接缝就少一处隐患（示意图）</figcaption>
+          <img loading="lazy" decoding="async" src="assets/corridor.jpg" alt="展厅整张通铺的塑胶地板实景" width="1200">
+          <figcaption data-en="Commercial &middot; Showroom ｜ One continuous floor for a more complete look (site reference)">商业 · 展厅｜通铺整面，视觉更完整（实景参考）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实景案例 -->
+  <section class="pad cases" id="cases">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">06 ／ SITE REFERENCES</p>
+          <h2 data-en="Floors we have laid,<br><em>on real sites</em>">实景案例，<br>铺出来的效果</h2>
+        </div>
+        <p class="side" data-en="Real installations in kindergartens, schools, hospitals and libraries &mdash; laid in one piece, the way we recommend. For reference only.">幼儿园、学校、医院、图书馆等场地的整张铺贴实景，供选材参考，实际效果以现场与批次为准。</p>
+      </div>
+      <div class="case-grid">
+        <figure class="case-card reveal">
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-1.jpg" alt="幼儿园活动大厅整张铺贴的浅绿色地面实景" width="900"></div>
+          <figcaption class="tx"><b data-en="Kindergarten &middot; Activity hall">幼儿园 · 活动大厅</b><small data-en="Seamless roll &middot; light green">整张铺贴 · 浅绿色地面</small></figcaption>
+        </figure>
+        <figure class="case-card reveal d1">
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-2.jpg" alt="楼梯踏步蓝灰拼色实景" width="900"></div>
+          <figcaption class="tx"><b data-en="Stair treads &middot; Blue &amp; grey">楼梯踏步 · 蓝灰拼色</b><small data-en="Treads and nosing matched">踏步与收边配套</small></figcaption>
+        </figure>
+        <figure class="case-card reveal d2">
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-3.jpg" alt="医院走廊同质透心地面实景" width="900"></div>
+          <figcaption class="tx"><b data-en="Hospital &middot; Clean corridor">医院 · 洁净走廊</b><small data-en="Homogeneous vinyl, easy to clean">同质透心 · 耐擦洗</small></figcaption>
+        </figure>
+        <figure class="case-card reveal d3">
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-4.jpg" alt="图书馆阅读区整张铺贴地面实景" width="900"></div>
+          <figcaption class="tx"><b data-en="Library &middot; Reading area">图书馆 · 阅读区</b><small data-en="One-piece floor for public space">公共空间整张铺贴</small></figcaption>
         </figure>
       </div>
     </div>
@@ -736,7 +796,7 @@
   <section class="sample" id="sample">
     <div class="wrap sample-in">
       <div class="reveal">
-        <p class="eyebrow">06 ／ FREE SAMPLE</p>
+        <p class="eyebrow">07 ／ FREE SAMPLE</p>
         <h2 data-en="See the color first,<br><em>then order.</em>">先看色，<br><em>再下单。</em></h2>
         <p data-en="Color and thickness are hard to judge from a picture; hold a sample, lay it on the floor and you will know. Tell us the color family and the application &mdash; Longshuo posts free samples to you. Talk quantity and price once you are happy with the color.">颜色和厚度，图片看不准，拿到手里铺在地上最清楚。告诉我们想要的色系与场地用途，龙硕免费寄样上门，满意再谈数量与价格。</p>
         <ul class="sample-steps">
@@ -751,7 +811,7 @@
       </div>
       <div class="sample-photo reveal d1">
         <span class="badge" data-en="Free samples &middot; see the color first">免费寄样 · 看色再定</span>
-        <img src="assets/sample.jpg" alt="十余种木纹花色的 PVC 地板卷材样品并排站立展示" width="1200">
+        <img loading="lazy" decoding="async" src="assets/sample.jpg" alt="十余种木纹花色的 PVC 地板卷材样品并排站立展示" width="1200">
         <span class="cap" data-en="A dozen wood-grain options in a row &middot; actual colors are subject to the swatches sent">十余种木纹花色并排可选 · 实际以寄出色卡为准</span>
       </div>
     </div>
@@ -761,7 +821,7 @@
   <section class="pad" id="contact">
     <div class="wrap contact-grid">
       <div class="reveal">
-        <p class="eyebrow">07 ／ CONTACT</p>
+        <p class="eyebrow">08 ／ CONTACT</p>
         <h2 data-en="Tell us about your site,<br>we will match an order">说说你的场地，<br>我们帮你配一单</h2>
         <p class="desc" data-en="Wholesale, project and retail orders are all welcome. Calling or adding WeChat? Mention the application, approximate area and the color or product you have in mind &mdash; the more we know, the faster the matching and quote.">批发、工程、零售都接。来电或加微信时，告知「场地用途 + 大概面积 + 想要的色系或品类」，能更快给出配货建议与报价。</p>
         <ul class="contact-list">
@@ -837,6 +897,7 @@
             <li><a href="#about" data-en="About us">关于我们</a></li>
             <li><a href="#custom" data-en="Custom service">定制服务</a></li>
             <li><a href="#scenes" data-en="Applications">应用场景</a></li>
+            <li><a href="#cases" data-en="Site references">实景案例</a></li>
             <li><a href="#sample" data-en="Free samples">免费寄样</a></li>
             <li><a href="#contact" data-en="Contact">联系我们</a></li>
           </ul>
