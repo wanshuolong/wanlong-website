@@ -376,6 +376,16 @@
     .catbar li + li::before{display:none}
     .catbar ul{gap:0 16px;padding:8px 0}
     .contact-list li{grid-template-columns:76px 1fr}
+    .nav{gap:10px}
+    .brand{gap:9px;min-width:0}
+    .brand-mark{width:34px;height:34px;border-radius:10px}
+    .brand-mark svg{width:19px;height:19px}
+    .brand-text{min-width:0}
+    .brand-text b{font-size:18px;letter-spacing:.05em;line-height:1.1;white-space:nowrap}
+    .nav-cta{gap:8px}
+    .nav-cta .btn{display:none}
+    .lang-btn{height:36px;min-width:40px;padding:0 10px}
+    .burger{width:40px;height:40px;flex-shrink:0}
   }
 </style>
 <link rel="canonical" href="https://longshuotrade.com/">
@@ -389,6 +399,13 @@
 <meta property="og:url" content="https://longshuotrade.com/">
 <meta property="og:image" content="https://longshuotrade.com/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shandong Longshuo International Trade Co., Ltd. · One-stop Flooring Supplier">
+<meta name="twitter:description" content="Vinyl flooring, linoleum, sports &amp; dance flooring, homogeneous vinyl, LVT, artificial grass and accessories &mdash; 1.1 million m&sup2; in stock, 5,000+ dealers.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Longshuo warehouse in Linyi, Shandong &mdash; rows of PVC flooring rolls kept in stock">
+<meta name="theme-color" content="#131615">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Shandong Longshuo International Trade Co., Ltd.","alternateName":"山东龙硕国际贸易有限公司","url":"https://longshuotrade.com/","logo":"https://longshuotrade.com/assets/icon-180.png","image":"https://longshuotrade.com/assets/og.jpg","telephone":"+86-199-6397-9388","contactPoint":{"@type":"ContactPoint","telephone":"+86-199-6397-9388","contactType":"sales","availableLanguage":["en","zh-CN"]},"address":{"@type":"PostalAddress","streetAddress":"Wanshuolong PVC Flooring National Operations Center, Linyi High-tech Industrial Development Zone, Lanshan District","addressLocality":"Linyi","addressRegion":"Shandong","addressCountry":"CN"}}
 </script>
@@ -401,7 +418,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="山东龙硕国际贸易有限公司 首页">
+    <a class="brand" href="#top" aria-label="山东龙硕国际贸易有限公司 首页" data-en-aria="Shandong Longshuo International Trade Co., Ltd. — Home">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 7.5l8-4 8 4-8 4z"/><path d="M4 12l8 4 8-4"/><path d="M4 16.5l8 4 8-4"/></svg>
       </span>
@@ -410,7 +427,7 @@
         <small data-en="LONGSHUO · INTERNATIONAL TRADE">LONGSHUO · 山东龙硕国际贸易</small>
       </span>
     </a>
-    <nav class="nav-links" id="navLinks" aria-label="主导航">
+    <nav class="nav-links" id="navLinks" aria-label="主导航" data-en-aria="Main navigation">
       <a href="#about" data-en="About">关于龙硕</a>
       <a href="#products" data-en="Products">产品系列</a>
       <a href="#custom" data-en="Custom">定制服务</a>
@@ -422,7 +439,7 @@
       <span class="nav-tel">199 6397 9388</span>
       <button class="lang-btn" id="langBtn" type="button" aria-label="切换语言 / Switch language">EN</button>
       <a class="btn btn-solid" href="#contact" data-en="Get a Quote">获取报价</a>
-      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+      <button class="burger" id="burger" aria-label="打开菜单" data-en-aria="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -447,19 +464,19 @@
         </ul>
       </div>
 
-      <div class="hero-board" role="img" aria-label="龙硕七大主营品类：塑胶地板、地板革、运动舞蹈、同质透心、LVT 石塑、配套辅材、草坪地垫">
+      <div class="hero-board" role="img" aria-label="龙硕七大主营品类：塑胶地板、地板革、运动舞蹈、同质透心、LVT 石塑、配套辅材、草坪地垫" data-en-aria="Longshuo's seven core categories: vinyl flooring, linoleum, sports and dance, homogeneous vinyl, LVT, accessories and artificial grass">
         <div class="hb-top">
           <p data-en="ONE-STOP SUPPLY ／ 7 CATEGORIES">ONE-STOP SUPPLY ／ 七大品类</p>
           <span class="hb-badge" data-en="In stock <b>1.1M m&sup2;</b>">常备库存 <b>110 万㎡</b></span>
         </div>
         <div class="grid6">
-          <div class="tile" style="--sw:#7e8b82"><img src="assets/cat-1.jpg" alt="学校走廊整张铺贴的浅灰色塑胶地板实景"><b data-en="Vinyl<small>VINYL</small>">塑胶地板<small>VINYL</small></b></div>
-          <div class="tile" style="--sw:#b7ac97"><img src="assets/cat-2.jpg" alt="地板革实景"><b data-en="Linoleum<small>LINOLEUM</small>">地板革<small>LINOLEUM</small></b></div>
-          <div class="tile" style="--sw:#a2583d"><img src="assets/cat-3.jpg" alt="舞蹈室镜墙、把杆与灰色舞蹈地胶实景"><b data-en="Sports &amp; Dance<small>SPORTS</small>">运动舞蹈<small>SPORTS</small></b></div>
-          <div class="tile" style="--sw:#cfc6af"><img src="assets/cat-4.jpg" alt="同质透心地板实景"><b data-en="Homogeneous<small>HOMOGENEOUS</small>">同质透心<small>HOMOGENEOUS</small></b></div>
-          <div class="tile" style="--sw:#4e5a55"><img src="assets/cat-5.jpg" alt="LVT 石塑地板实景"><b data-en="LVT<small>LVT</small>">LVT 石塑<small>LVT</small></b></div>
-          <div class="tile" style="--sw:#8c7e67"><img src="assets/cat-6.jpg" alt="PVC 上墙护角、收边条等多色配套辅材"><b data-en="Accessories<small>ACCESSORIES</small>">配套辅材<small>ACCESSORIES</small></b></div>
-          <div class="tile wide" style="--sw:#77895a"><img src="assets/cat-7.jpg" alt="草坪地垫实景"><b data-en="Artificial Grass &amp; Mats<small>TURF &amp; MATS</small>">草坪地垫<small>TURF &amp; MATS</small></b></div>
+          <div class="tile" style="--sw:#7e8b82"><img src="assets/cat-1.jpg" alt="学校走廊整张铺贴的浅灰色塑胶地板实景" data-en-alt="School corridor laid with light grey vinyl flooring in one piece" width="900" height="1200"><b data-en="Vinyl<small>VINYL</small>">塑胶地板<small>VINYL</small></b></div>
+          <div class="tile" style="--sw:#b7ac97"><img src="assets/cat-2.jpg" alt="地板革实景" data-en-alt="Linoleum flooring preview" width="900" height="1200"><b data-en="Linoleum<small>LINOLEUM</small>">地板革<small>LINOLEUM</small></b></div>
+          <div class="tile" style="--sw:#a2583d"><img src="assets/cat-3.jpg" alt="舞蹈室镜墙、把杆与灰色舞蹈地胶实景" data-en-alt="Dance studio with mirrored wall, barre and grey dance flooring" width="900" height="675"><b data-en="Sports &amp; Dance<small>SPORTS</small>">运动舞蹈<small>SPORTS</small></b></div>
+          <div class="tile" style="--sw:#cfc6af"><img src="assets/cat-4.jpg" alt="同质透心地板实景" data-en-alt="Homogeneous vinyl flooring preview" width="900" height="1200"><b data-en="Homogeneous<small>HOMOGENEOUS</small>">同质透心<small>HOMOGENEOUS</small></b></div>
+          <div class="tile" style="--sw:#4e5a55"><img src="assets/cat-5.jpg" alt="LVT 石塑地板实景" data-en-alt="LVT vinyl tile flooring preview" width="520" height="520"><b data-en="LVT<small>LVT</small>">LVT 石塑<small>LVT</small></b></div>
+          <div class="tile" style="--sw:#8c7e67"><img src="assets/cat-6.jpg" alt="PVC 上墙护角、收边条等多色配套辅材" data-en-alt="PVC corner guards and edge trims in assorted colours" width="1100" height="497"><b data-en="Accessories<small>ACCESSORIES</small>">配套辅材<small>ACCESSORIES</small></b></div>
+          <div class="tile wide" style="--sw:#77895a"><img src="assets/cat-7.jpg" alt="草坪地垫实景" data-en-alt="Artificial grass and mats preview" width="520" height="520"><b data-en="Artificial Grass &amp; Mats<small>TURF &amp; MATS</small>">草坪地垫<small>TURF &amp; MATS</small></b></div>
         </div>
         <div class="hb-foot">
           <span data-en="From main flooring to adhesives, <b>one order covers it all</b>">从主材到胶水辅料，<b>不用东奔西跑</b></span>
@@ -470,7 +487,7 @@
   </section>
 
   <!-- 品类条（静态，不滚动） -->
-  <div class="catbar" aria-label="主营品类">
+  <div class="catbar" aria-label="主营品类" data-en-aria="Core categories">
     <div class="wrap">
       <ul>
         <li><i class="cb-no">01</i><span class="cb-name" data-en="Vinyl">塑胶地板</span><small>VINYL</small></li>
@@ -485,7 +502,7 @@
   </div>
 
   <!-- 数据带 -->
-  <section class="stats" aria-label="龙硕实力数据">
+  <section class="stats" aria-label="龙硕实力数据" data-en-aria="Longshuo in numbers">
     <div class="wrap">
       <div class="stats-grid">
         <div class="stat reveal">
@@ -552,7 +569,7 @@
       </div>
 
       <div class="fig reveal">
-        <img loading="lazy" decoding="async" src="assets/warehouse.jpg" alt="龙硕临沂仓库实拍：货架间成排码放的 PVC 塑胶地板卷材" width="1200">
+        <img loading="lazy" decoding="async" src="assets/warehouse.jpg" alt="龙硕临沂仓库实拍：货架间成排码放的 PVC 塑胶地板卷材" data-en-alt="Longshuo's Linyi warehouse: rows of PVC flooring rolls on pallets" width="1200" height="675">
       </div>
       <p class="figcap reveal" data-en="Linyi warehouse, photo on site &middot; rows of PVC flooring rolls kept in stock">临沂仓库实拍 · 成排码放的 PVC 塑胶地板卷材常备现货</p>
     </div>
@@ -571,7 +588,7 @@
 
       <div class="prod-grid">
         <article class="card reveal" style="--sw:#7e8b82">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-1.jpg" alt="学校走廊整张铺贴的浅灰色塑胶地板实景"><span class="no">01</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-1.jpg" alt="学校走廊整张铺贴的浅灰色塑胶地板实景" data-en-alt="School corridor laid with light grey vinyl flooring in one piece" width="900" height="1200"><span class="no">01</span></div>
           <div class="body">
             <span class="kind" data-en="Vinyl ／ Commercial">Vinyl ／ 商用工装</span>
             <h3 data-en="Vinyl Flooring">塑胶地板</h3>
@@ -581,7 +598,7 @@
         </article>
 
         <article class="card reveal d1" style="--sw:#b7ac97">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-2.jpg" alt="地板革 实景"><span class="no">02</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-2.jpg" alt="地板革 实景" data-en-alt="Linoleum flooring preview" width="900" height="1200"><span class="no">02</span></div>
           <div class="body">
             <span class="kind" data-en="Linoleum ／ Roll">Linoleum ／ 卷材</span>
             <h3 data-en="Linoleum">地板革</h3>
@@ -591,7 +608,7 @@
         </article>
 
         <article class="card reveal d2" style="--sw:#a2583d">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-3.jpg" alt="舞蹈室镜墙、把杆与灰色舞蹈地胶实景"><span class="no">03</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-3.jpg" alt="舞蹈室镜墙、把杆与灰色舞蹈地胶实景" data-en-alt="Dance studio with mirrored wall, barre and grey dance flooring" width="900" height="675"><span class="no">03</span></div>
           <div class="body">
             <span class="kind" data-en="Sports &amp; Dance ／ Sports">Sports &amp; Dance ／ 运动</span>
             <h3 data-en="Sports &amp; Dance Flooring">运动舞蹈地板</h3>
@@ -601,7 +618,7 @@
         </article>
 
         <article class="card reveal" style="--sw:#cfc6af">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-4.jpg" alt="同质透心地板 实景"><span class="no">04</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-4.jpg" alt="同质透心地板 实景" data-en-alt="Homogeneous vinyl flooring preview" width="900" height="1200"><span class="no">04</span></div>
           <div class="body">
             <span class="kind" data-en="Homogeneous ／ Homogeneous vinyl">Homogeneous ／ 同质透心</span>
             <h3 data-en="Homogeneous Vinyl">同质透心地板</h3>
@@ -611,7 +628,7 @@
         </article>
 
         <article class="card reveal d1" style="--sw:#4e5a55">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-5.jpg" alt="LVT 石塑地板 实景"><span class="no">05</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-5.jpg" alt="LVT 石塑地板 实景" data-en-alt="LVT vinyl tile flooring preview" width="520" height="520"><span class="no">05</span></div>
           <div class="body">
             <span class="kind" data-en="LVT ／ Stone-plastic click">LVT ／ 石塑锁扣</span>
             <h3 data-en="LVT Flooring">LVT 石塑地板</h3>
@@ -621,7 +638,7 @@
         </article>
 
         <article class="card reveal d2" style="--sw:#8c7e67">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-6.jpg" alt="PVC 上墙护角、收边条等多色配套辅材"><span class="no">06</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-6.jpg" alt="PVC 上墙护角、收边条等多色配套辅材" data-en-alt="PVC corner guards and edge trims in assorted colours" width="1100" height="497"><span class="no">06</span></div>
           <div class="body">
             <span class="kind" data-en="Accessories ／ Accessories">Accessories ／ 配套</span>
             <h3 data-en="Accessories">配套辅材</h3>
@@ -631,7 +648,7 @@
         </article>
 
         <article class="card wide reveal" style="--sw:#77895a">
-          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-7.jpg" alt="草坪地垫 实景"><span class="no">07</span></div>
+          <div class="swatch"><img loading="lazy" decoding="async" src="assets/cat-7.jpg" alt="草坪地垫 实景" data-en-alt="Artificial grass and mats preview" width="520" height="520"><span class="no">07</span></div>
           <div class="body">
             <span class="kind" data-en="Turf ／ Turf &amp; mats">Turf ／ 草坪地垫</span>
             <h3 data-en="Artificial Grass &amp; Mats">草坪地垫</h3>
@@ -658,7 +675,7 @@
             <li data-en="Full accessory sets">辅材成套</li>
           </ul>
           <div class="custom-photo reveal">
-            <img loading="lazy" decoding="async" src="assets/swatches.jpg" alt="地板色卡与材质样块，用于核对花色与厚度" width="800">
+            <img loading="lazy" decoding="async" src="assets/swatches.jpg" alt="地板色卡与材质样块，用于核对花色与厚度" data-en-alt="Flooring colour cards and material samples for checking colours and thickness" width="800" height="584">
           </div>
           <p class="figcap reveal" style="text-align:left" data-en="Swatches first &mdash; feel the thickness, compare the color, then choose.">先寄样块，摸过厚度、比过颜色再定花色</p>
         </div>
@@ -750,11 +767,11 @@
 
       <div class="fig2 reveal">
         <figure>
-          <img loading="lazy" decoding="async" src="assets/sports.jpg" alt="舞蹈室镜墙与灰色舞蹈地胶整张铺贴实景" width="1200">
+          <img loading="lazy" decoding="async" src="assets/sports.jpg" alt="舞蹈室镜墙与灰色舞蹈地胶整张铺贴实景" data-en-alt="Dance studio laid in one piece with grey dance flooring and mirrored wall" width="1200" height="900">
           <figcaption data-en="Sports &middot; Dance ｜ Dance studios and rehearsal rooms laid in one piece (site reference)">运动 · 舞蹈｜舞蹈室、练功房整张铺贴地胶（实景参考）</figcaption>
         </figure>
         <figure>
-          <img loading="lazy" decoding="async" src="assets/corridor.jpg" alt="展厅整张通铺的塑胶地板实景" width="1200">
+          <img loading="lazy" decoding="async" src="assets/corridor.jpg" alt="展厅整张通铺的塑胶地板实景" data-en-alt="Showroom floor laid continuously in vinyl" width="1200" height="675">
           <figcaption data-en="Commercial &middot; Showroom ｜ One continuous floor for a more complete look (site reference)">商业 · 展厅｜通铺整面，视觉更完整（实景参考）</figcaption>
         </figure>
       </div>
@@ -773,19 +790,19 @@
       </div>
       <div class="case-grid">
         <figure class="case-card reveal">
-          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-1.jpg" alt="幼儿园活动大厅整张铺贴的浅绿色地面实景" width="900"></div>
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-1.jpg" alt="幼儿园活动大厅整张铺贴的浅绿色地面实景" data-en-alt="Kindergarten activity hall with light green flooring laid in one piece" width="900" height="523"></div>
           <figcaption class="tx"><b data-en="Kindergarten &middot; Activity hall">幼儿园 · 活动大厅</b><small data-en="Seamless roll &middot; light green">整张铺贴 · 浅绿色地面</small></figcaption>
         </figure>
         <figure class="case-card reveal d1">
-          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-2.jpg" alt="楼梯踏步蓝灰拼色实景" width="900"></div>
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-2.jpg" alt="楼梯踏步蓝灰拼色实景" data-en-alt="Stair treads in blue and grey two-tone finish" width="900" height="1200"></div>
           <figcaption class="tx"><b data-en="Stair treads &middot; Blue &amp; grey">楼梯踏步 · 蓝灰拼色</b><small data-en="Treads and nosing matched">踏步与收边配套</small></figcaption>
         </figure>
         <figure class="case-card reveal d2">
-          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-3.jpg" alt="医院走廊同质透心地面实景" width="900"></div>
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-3.jpg" alt="医院走廊同质透心地面实景" data-en-alt="Hospital corridor with homogeneous vinyl flooring" width="900" height="1200"></div>
           <figcaption class="tx"><b data-en="Hospital &middot; Clean corridor">医院 · 洁净走廊</b><small data-en="Homogeneous vinyl, easy to clean">同质透心 · 耐擦洗</small></figcaption>
         </figure>
         <figure class="case-card reveal d3">
-          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-4.jpg" alt="图书馆阅读区整张铺贴地面实景" width="900"></div>
+          <div class="ph"><img loading="lazy" decoding="async" src="assets/case-4.jpg" alt="图书馆阅读区整张铺贴地面实景" data-en-alt="Library reading area laid with continuous vinyl flooring" width="900" height="675"></div>
           <figcaption class="tx"><b data-en="Library &middot; Reading area">图书馆 · 阅读区</b><small data-en="One-piece floor for public space">公共空间整张铺贴</small></figcaption>
         </figure>
       </div>
@@ -811,7 +828,7 @@
       </div>
       <div class="sample-photo reveal d1">
         <span class="badge" data-en="Free samples &middot; see the color first">免费寄样 · 看色再定</span>
-        <img loading="lazy" decoding="async" src="assets/sample.jpg" alt="2.0 密实系列色卡实拍：木纹与石纹花色" width="1200">
+        <img loading="lazy" decoding="async" src="assets/sample.jpg" alt="2.0 密实系列色卡实拍：木纹与石纹花色" data-en-alt="2.0 dense series colour card: wood-grain and stone-look options" width="1200" height="1600">
         <span class="cap" data-en="2.0 dense series color card &middot; actual colors are subject to the swatch sent">2.0 密实系列色卡 · 花色以实物色卡为准</span>
       </div>
     </div>
@@ -833,9 +850,9 @@
         </ul>
       </div>
 
-      <form class="reveal d1" novalidate aria-label="询价表单">
+      <form class="reveal d1" novalidate aria-label="询价表单" data-en-aria="Inquiry form">
         <h3 data-en="Leave your request, we will call you back">留下需求，我们回电</h3>
-        <p class="hint" data-en="This form is a placeholder for the demo; on launch it can push to WeChat or email.">手填表单为样版占位，上线后可接微信提醒或邮箱通知。</p>
+        <p class="hint" data-en="Leave your number and we will get back within one working day &mdash; or message us on WeChat at 199 6397 9388 (same as phone).">留下手机号，我们一个工作日内联系您；也可以直接加微信 199 6397 9388（同手机号）。</p>
         <div class="field-row">
           <div class="field">
             <label for="f-name" data-en="Name">称呼</label>
@@ -865,7 +882,7 @@
           <textarea id="f-msg" name="msg" placeholder="例如：学校走廊，约 300 平，想要浅灰色，要不要补胶水" data-en-ph="e.g. School corridor, about 300 m&sup2;, light grey &mdash; should we include adhesive?"></textarea>
         </div>
         <button class="btn btn-solid" type="submit" data-en="Submit request">提交需求</button>
-        <p class="note" id="formNote" data-en="We will call back within one working day.">提交后我们会在一个工作日内回电</p>
+        <p class="note" id="formNote" aria-live="polite" data-en="Fill in your name and phone, then tap Submit &mdash; we will prepare your request for WeChat or a call.">填写称呼和手机号后点「提交需求」，内容会整理好供你发给微信或来电时使用</p>
       </form>
     </div>
   </section>
@@ -915,7 +932,7 @@
     </div>
     <div class="foot-bot">
       <span data-en="&copy; 2026 Shandong Longshuo International Trade Co., Ltd.">© 2026 山东龙硕国际贸易有限公司</span>
-      <span data-en="Demo site &mdash; please verify copy and address before launch">本页为官网样版，正式上线前请核对文案与地址</span>
+      <span data-en="Vinyl &middot; Linoleum &middot; Sports &amp; Dance &middot; Homogeneous &middot; LVT &middot; Turf &middot; Accessories">塑胶地板 · 地板革 · 运动舞蹈 · 同质透心 · LVT 石塑 · 草坪地垫 · 配套辅材</span>
     </div>
   </div>
 </footer>
@@ -951,8 +968,18 @@
     var titleZh = document.title;
     var titleEn = 'Shandong Longshuo International Trade Co., Ltd. · One-stop Flooring Supplier';
     var note = document.getElementById('formNote');
-    var noteDoneZh = '样版演示：正式上线后此处会提交并把需求推送到微信 / 邮箱';
-    var noteDoneEn = 'Demo only: on launch this form will submit and push the request to WeChat / email';
+    var noteMsgs = {
+      copied: { zh: '需求已复制 ✓ 粘贴发到微信（199 6397 9388）或直接来电，我们一个工作日内回复。', en: 'Request copied ✓ Paste it into WeChat (199 6397 9388) or call us &mdash; we reply within one working day.' },
+      fail: { zh: '请直接拨打 199 6397 9388 或加微信（同号），把需求告诉我们。', en: 'Please call +86 199 6397 9388 or add the same number on WeChat.' },
+      err: { zh: '请先填写称呼和手机号，方便我们回电。', en: 'Please fill in your name and phone number so we can call you back.' }
+    };
+    window.wlI18nNote = function (state) {
+      if (!note) return;
+      note.dataset.state = state;
+      var en = document.documentElement.lang === 'en';
+      note.textContent = noteMsgs[state][en ? 'en' : 'zh'];
+      note.style.color = state === 'copied' ? '#2e6b4f' : '#a9553c';
+    };
 
     function apply(lang) {
       var isEn = lang === 'en';
@@ -966,10 +993,15 @@
         if (!el.hasAttribute('data-zh-ph')) el.setAttribute('data-zh-ph', el.getAttribute('placeholder') || '');
         el.setAttribute('placeholder', isEn ? el.getAttribute('data-en-ph') : el.getAttribute('data-zh-ph'));
       });
-      if (note.dataset.done === '1') {
-        note.textContent = isEn ? noteDoneEn : noteDoneZh;
-        note.style.color = '#a9553c';
-      }
+      document.querySelectorAll('[data-en-alt]').forEach(function (el) {
+        if (!el.hasAttribute('data-zh-alt')) el.setAttribute('data-zh-alt', el.getAttribute('alt') || '');
+        el.setAttribute('alt', isEn ? el.getAttribute('data-en-alt') : el.getAttribute('data-zh-alt'));
+      });
+      document.querySelectorAll('[data-en-aria]').forEach(function (el) {
+        if (!el.hasAttribute('data-zh-aria')) el.setAttribute('data-zh-aria', el.getAttribute('aria-label') || '');
+        el.setAttribute('aria-label', isEn ? el.getAttribute('data-en-aria') : el.getAttribute('data-zh-aria'));
+      });
+      if (note.dataset.state) window.wlI18nNote(note.dataset.state);
       btn.textContent = isEn ? '中文' : 'EN';
       btn.setAttribute('aria-pressed', isEn ? 'true' : 'false');
       try { localStorage.setItem('wl_lang', lang); } catch (e) {}
@@ -985,15 +1017,24 @@
     if (saved !== 'zh') apply('en');
   })();
 
-  // 表单（样版不做真实提交）
+  // 表单：校验后把整理好的需求复制到剪贴板，发微信或来电即可
   var form = document.querySelector('form');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var isEn = document.documentElement.lang === 'en';
-    var note = document.getElementById('formNote');
-    note.dataset.done = '1';
-    note.textContent = isEn ? 'Demo only: on launch this form will submit and push the request to WeChat / email' : '样版演示：正式上线后此处会提交并把需求推送到微信 / 邮箱';
-    note.style.color = '#a9553c';
+    var name = document.getElementById('f-name'), tel = document.getElementById('f-tel'), need = document.getElementById('f-need'), msg = document.getElementById('f-msg');
+    var digits = (tel.value || '').replace(/\D/g, '');
+    if (!name.value.trim() || digits.length < 7) {
+      window.wlI18nNote('err');
+      (name.value.trim() ? tel : name).focus();
+      return;
+    }
+    var text = isEn
+      ? '[Inquiry] Name: ' + name.value.trim() + '\nPhone: ' + tel.value.trim() + '\nCategory: ' + need.value + (msg.value.trim() ? '\nSite / area: ' + msg.value.trim() : '')
+      : '【询价】称呼：' + name.value.trim() + '\n手机：' + tel.value.trim() + '\n品类：' + need.value + (msg.value.trim() ? '\n场地与面积：' + msg.value.trim() : '');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { window.wlI18nNote('copied'); }, function () { window.wlI18nNote('fail'); });
+    } else { window.wlI18nNote('fail'); }
   });
 </script>
 </body>
