@@ -851,6 +851,7 @@
       </div>
 
       <form class="reveal d1" novalidate aria-label="询价表单" data-en-aria="Inquiry form">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <h3 data-en="Leave your request, we will call you back">留下需求，我们回电</h3>
         <p class="hint" data-en="Leave your number and we will get back within one working day &mdash; or message us on WeChat at +86 199 6397 9388 (same as phone).">留下手机号，我们一个工作日内联系您；也可以直接加微信 +86 199 6397 9388（同手机号）。</p>
         <div class="field-row">
@@ -882,7 +883,7 @@
           <textarea id="f-msg" name="msg" placeholder="例如：学校走廊，约 300 平，想要浅灰色，要不要补胶水" data-en-ph="e.g. School corridor, about 300 m&sup2;, light grey &mdash; should we include adhesive?"></textarea>
         </div>
         <button class="btn btn-solid" type="submit" data-en="Submit request">提交需求</button>
-        <p class="note" id="formNote" aria-live="polite" data-en="Fill in your name and phone, then tap Submit &mdash; we will prepare your request for WeChat or a call.">填写称呼和手机号后点「提交需求」，内容会整理好供你发给微信或来电时使用</p>
+        <p class="note" id="formNote" aria-live="polite" data-en="We will call back within one working day. For anything urgent, call +86 199 6397 9388 (WeChat same number).">提交后我们会在一个工作日内回电；急事直接拨 +86 199 6397 9388（微信同号）</p>
       </form>
     </div>
   </section>
@@ -969,8 +970,10 @@
     var titleEn = 'Shandong Longshuo International Trade Co., Ltd. · One-stop Flooring Supplier';
     var note = document.getElementById('formNote');
     var noteMsgs = {
-      copied: { zh: '需求已复制 ✓ 粘贴发到微信（+86 199 6397 9388）或直接来电，我们一个工作日内回复。', en: 'Request copied ✓ Paste it into WeChat (+86 199 6397 9388) or call us &mdash; we reply within one working day.' },
-      fail: { zh: '请直接拨打 +86 199 6397 9388 或加微信（同号），把需求告诉我们。', en: 'Please call +86 199 6397 9388 or add the same number on WeChat.' },
+      sending: { zh: '正在提交…', en: 'Sending...' },
+      sent: { zh: '已收到需求 ✓ 我们会在一个工作日内回复；急的话直接拨 +86 199 6397 9388（微信同号）。', en: 'Request received ✓ We will reply within one working day. For anything urgent, call +86 199 6397 9388 (WeChat same number).' },
+      copied: { zh: '提交没有成功，已把你的需求复制好 ✓ 请粘贴发到微信 +86 199 6397 9388 或直接来电。', en: 'Sending failed, but your request has been copied ✓ Paste it into WeChat (+86 199 6397 9388) or just call us.' },
+      fail: { zh: '提交没有成功，请直接拨打 +86 199 6397 9388 或加微信（同号）。', en: 'Sending failed. Please call +86 199 6397 9388 or add the same number on WeChat.' },
       err: { zh: '请先填写称呼和手机号，方便我们回电。', en: 'Please fill in your name and phone number so we can call you back.' }
     };
     window.wlI18nNote = function (state) {
@@ -978,7 +981,7 @@
       note.dataset.state = state;
       var en = document.documentElement.lang === 'en';
       note.textContent = noteMsgs[state][en ? 'en' : 'zh'];
-      note.style.color = state === 'copied' ? '#2e6b4f' : '#a9553c';
+      note.style.color = state === 'sent' ? '#2e6b4f' : (state === 'sending' ? '#7c8385' : '#a9553c');
     };
 
     function apply(lang) {
@@ -1017,10 +1020,13 @@
     if (saved !== 'zh') apply('en');
   })();
 
-  // 表单：校验后把整理好的需求复制到剪贴板，发微信或来电即可
+  // 表单：提交到 FormSubmit，成功后发到邮箱；失败时把需求复制到剪贴板，发微信或来电
   var form = document.querySelector('form');
+  var formBtn = form.querySelector('button[type="submit"]');
+  var formSending = false;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (formSending) return;
     var isEn = document.documentElement.lang === 'en';
     var name = document.getElementById('f-name'), tel = document.getElementById('f-tel'), need = document.getElementById('f-need'), msg = document.getElementById('f-msg');
     var digits = (tel.value || '').replace(/\D/g, '');
@@ -1029,12 +1035,31 @@
       (name.value.trim() ? tel : name).focus();
       return;
     }
-    var text = isEn
-      ? '[Inquiry] Name: ' + name.value.trim() + '\nPhone: ' + tel.value.trim() + '\nCategory: ' + need.value + (msg.value.trim() ? '\nSite / area: ' + msg.value.trim() : '')
-      : '【询价】称呼：' + name.value.trim() + '\n手机：' + tel.value.trim() + '\n品类：' + need.value + (msg.value.trim() ? '\n场地与面积：' + msg.value.trim() : '');
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () { window.wlI18nNote('copied'); }, function () { window.wlI18nNote('fail'); });
-    } else { window.wlI18nNote('fail'); }
+    formSending = true;
+    var payload = {
+      '称呼 / Name': name.value.trim(), '电话 / Phone': tel.value.trim(), '品类 / Category': need.value,
+      '场地与面积 / Site & area': msg.value.trim(), '来源': '龙硕外贸站 longshuotrade.com',
+      _subject: '龙硕官网询价｜' + name.value.trim() + '｜' + need.value,
+      _template: 'table', _captcha: 'false', _honey: ''
+    };
+    window.wlI18nNote('sending');
+    if (formBtn) formBtn.disabled = true;
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+    var endpoint = ['https://formsubmit.co/ajax/', '17660582228', '@', '163.com'].join('');
+    fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload), signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (!j || String(j.success) !== 'true') { throw new Error('not ok'); } if (timer) clearTimeout(timer); window.wlI18nNote('sent'); form.reset(); })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        var text = isEn
+          ? '[Inquiry] Name: ' + payload['称呼 / Name'] + '\nPhone: ' + payload['电话 / Phone'] + '\nCategory: ' + payload['品类 / Category'] + (payload['场地与面积 / Site & area'] ? '\nSite / area: ' + payload['场地与面积 / Site & area'] : '')
+          : '【询价】称呼：' + payload['称呼 / Name'] + '\n手机：' + payload['电话 / Phone'] + '\n品类：' + payload['品类 / Category'] + (payload['场地与面积 / Site & area'] ? '\n场地与面积：' + payload['场地与面积 / Site & area'] : '');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { window.wlI18nNote('copied'); }, function () { window.wlI18nNote('fail'); });
+        } else { window.wlI18nNote('fail'); }
+      })
+      .then(function () { formSending = false; if (formBtn) formBtn.disabled = false; });
   });
 </script>
 </body>
