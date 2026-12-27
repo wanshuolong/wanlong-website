@@ -970,7 +970,7 @@
     var titleEn = 'Shandong Longshuo International Trade Co., Ltd. · One-stop Flooring Supplier';
     var note = document.getElementById('formNote');
     var noteMsgs = {
-      sending: { zh: '正在提交…', en: 'Sending...' },
+      sending: { zh: '正在提交，请稍候（约 5–15 秒）…', en: 'Sending, please wait (about 5-15 seconds)...' },
       sent: { zh: '已收到需求 ✓ 我们会在一个工作日内回复；急的话直接拨 +86 199 6397 9388（微信同号）。', en: 'Request received ✓ We will reply within one working day. For anything urgent, call +86 199 6397 9388 (WeChat same number).' },
       copied: { zh: '提交没有成功，已把你的需求复制好 ✓ 请粘贴发到微信 +86 199 6397 9388 或直接来电。', en: 'Sending failed, but your request has been copied ✓ Paste it into WeChat (+86 199 6397 9388) or just call us.' },
       fail: { zh: '提交没有成功，请直接拨打 +86 199 6397 9388 或加微信（同号）。', en: 'Sending failed. Please call +86 199 6397 9388 or add the same number on WeChat.' },
@@ -1045,7 +1045,7 @@
     window.wlI18nNote('sending');
     if (formBtn) formBtn.disabled = true;
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
-    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 25000) : null;
     var endpoint = ['https://formsubmit.co/ajax/', '17660582228', '@', '163.com'].join('');
     fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload), signal: ctrl ? ctrl.signal : undefined })
       .then(function (r) { return r.json(); })
