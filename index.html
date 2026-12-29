@@ -455,6 +455,31 @@
     .lb{padding:14px}
     .lb-x{top:10px;right:12px}
   }
+
+  /* ============ 工厂与生产 ============ */
+  .fg{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
+  .fg>*,.fg-row>*{min-width:0}
+  .fg figure,.fg-row figure{min-width:0;position:relative;overflow:hidden;border-radius:var(--r-lg);background:#101514;margin:0}
+  .fg img,.fg-row img{position:absolute;inset:0;width:100%;max-width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+  .fg figure:hover img,.fg-row figure:hover img{transform:scale(1.04)}
+  .fg figcaption,.fg-row figcaption{position:absolute;left:0;right:0;bottom:0;padding:46px 22px 18px;background:linear-gradient(0deg,rgba(12,14,13,.88),rgba(12,14,13,0));color:#fff;display:flex;flex-direction:column;gap:3px;pointer-events:none}
+  .fg figcaption b,.fg-row figcaption b{font-family:var(--serif);font-size:17px;font-weight:700;letter-spacing:.01em}
+  html[lang="en"] .fg figcaption b,html[lang="en"] .fg-row figcaption b{letter-spacing:0}
+  .fg figcaption span,.fg-row figcaption span{font-size:12.5px;color:rgba(255,255,255,.8);line-height:1.65}
+  .fg-main{aspect-ratio:4/3}
+  .fg-side{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+  .fg-side figure{min-height:0}
+  .fg-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);gap:18px;margin-top:18px}
+  .fg-row figure{height:300px}
+  @media (max-width:640px){
+    .fg{grid-template-columns:minmax(0,1fr);gap:14px}
+    .fg-side{gap:14px}
+    .fg-side figure{aspect-ratio:16/10}
+    .fg-main{aspect-ratio:4/3}
+    .fg-row{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+    .fg-row figure{height:auto;aspect-ratio:4/3}
+    .fg-row .fg-ship{aspect-ratio:16/9}
+  }
 </style>
 <link rel="canonical" href="https://longshuotrade.com/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -644,12 +669,51 @@
     </div>
   </section>
 
+  <!-- 工厂与生产 -->
+  <section class="pad" id="factory">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">03 ／ FACTORY &amp; PRODUCTION</p>
+          <h2 data-en="From the line to the loading bay,<br>every step in view">从产线下线到装车，<br>每一步都看得见</h2>
+        </div>
+        <p class="side" data-en="Real photos from our production lines and the Linyi warehouse: calendering, lamination, winding and full-truck loading &mdash; so you know where your order is made and how it ships.">生产线与临沂仓实拍：压延复合、同透成型、收卷分切到整车装车——订单在哪儿做、怎么发走，一目了然。</p>
+      </div>
+      <div class="fg reveal">
+        <figure class="fg-main">
+          <img loading="lazy" decoding="async" src="assets/prod-main.webp" alt="压延复合产线：木纹卷材在大辊上连续成型" data-en-alt="Calendering and lamination line: wood-grain vinyl running over the main calender rolls" width="1600" height="1200">
+          <figcaption><b data-en="Calendering &amp; lamination line">压延复合产线</b><span data-en="Vinyl formed, laminated and embossed on the line &mdash; colors and thickness made to order">卷材在线成型、贴膜压花，花色与厚度按订单排产</span></figcaption>
+        </figure>
+        <div class="fg-side">
+          <figure>
+            <img loading="lazy" decoding="async" src="assets/prod-1.webp" alt="同质透心产线：蓝色同透卷材过辊成型" data-en-alt="Homogeneous vinyl line: blue homogeneous rolls running through the rollers" width="1600" height="900">
+            <figcaption><b data-en="Homogeneous vinyl line">同质透心产线</b><span data-en="Blue homogeneous vinyl formed through the rollers, wear layer bonded in one pass">蓝色同透卷材过辊成型，耐磨层同步复合</span></figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" decoding="async" src="assets/prod-2.webp" alt="在线压光收卷：白色大卷在冷却辊上连续生产" data-en-alt="In-line calendering and winding: a large white roll running on the cooling rollers" width="1500" height="1125">
+            <figcaption><b data-en="In-line calendering &amp; winding">在线压光 · 收卷</b><span data-en="Continuous large-roll production, widths 1.8&ndash;3.7 m cut to order">大卷连续生产，幅宽 1.8–3.7m 按需分切</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="fg-row reveal d1">
+        <figure>
+          <img loading="lazy" decoding="async" src="assets/prod-3.webp" alt="运动舞蹈地胶产线：绿色卷材收卷下线" data-en-alt="Sports and dance vinyl line: green rolls wound at the end of the line" width="1400" height="972">
+          <figcaption><b data-en="Sports &amp; dance vinyl">运动 · 舞蹈地胶</b><span data-en="Green sports rolls wound and palletised at the end of the line">绿色卷材收卷下线，按卷打托待发</span></figcaption>
+        </figure>
+        <figure class="fg-ship">
+          <img loading="lazy" decoding="async" src="assets/prod-ship.webp" alt="整车发货：红色货车装满打好包装的 PVC 地板卷材" data-en-alt="Full-truck loading: a red truck fully loaded with wrapped PVC flooring rolls" width="1800" height="960">
+          <figcaption><b data-en="Full-truck &amp; LCL dispatch">整车 / 整柜发货</b><span data-en="Loaded at the Linyi warehouse for nationwide delivery, with onward port dispatch for export orders">临沂仓装车直发全国，外贸订单无缝衔接港口出运</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- 产品系列 -->
   <section class="pad" id="products">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">03 ／ PRODUCTS</p>
+          <p class="eyebrow">04 ／ PRODUCTS</p>
           <h2 data-en="Seven core categories<br>for commercial &amp; sports spaces">七大主营品类<br>覆盖商用与运动场景</h2>
         </div>
         <p class="side" data-en="Main materials, accessories, colors and specs, all in one place. <a href=&quot;#custom&quot;>See custom options &rarr;</a>">主材、辅材、花色、规格一次说清。<a href="#custom">还能按需定制 →</a></p>
@@ -757,7 +821,7 @@
     <div class="wrap">
       <div class="custom-grid">
         <div class="reveal">
-          <p class="eyebrow">04 ／ CUSTOM</p>
+          <p class="eyebrow">05 ／ CUSTOM</p>
           <h2 data-en="Custom products,<br>made for your site">可定制产品，<br>按你的场地来</h2>
           <p class="lead" data-en="Beyond stock items, Longshuo takes made-to-sample and made-to-drawing orders: color, size, thickness and packaging are all open to discussion. Tell us the application and quantity &mdash; we will come back with a proposal, a color card and a lead time.">现货之外，龙硕也承接来图来样定制：花色、规格、厚度、包装都能谈。说清用途与数量，我们给方案、给色卡、给交期。</p>
           <ul class="custom-tags">
@@ -808,7 +872,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">05 ／ SCENARIOS</p>
+          <p class="eyebrow">06 ／ SCENARIOS</p>
           <h2 data-en="Wherever it goes, it fits">铺到哪儿，都配得上</h2>
         </div>
         <p class="side" data-en="Not sure which to choose? Send us the application and area &mdash; we will match the goods to your scenario and budget.">不确定选哪一款？把场地用途和面积发过来，按场景与预算帮你配货。</p>
@@ -875,7 +939,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">06 ／ SITE REFERENCES</p>
+          <p class="eyebrow">07 ／ SITE REFERENCES</p>
           <h2 data-en="Floors we have laid,<br><em>on real sites</em>">实景案例，<br>铺出来的效果</h2>
         </div>
         <p class="side" data-en="Real installations in kindergartens, schools, hospitals and libraries &mdash; laid in one piece, the way we recommend. For reference only.">幼儿园、学校、医院、图书馆等场地的整张铺贴实景，供选材参考，实际效果以现场与批次为准。</p>
@@ -905,7 +969,7 @@
   <section class="sample" id="sample">
     <div class="wrap sample-in">
       <div class="reveal">
-        <p class="eyebrow">07 ／ FREE SAMPLE</p>
+        <p class="eyebrow">08 ／ FREE SAMPLE</p>
         <h2 data-en="See the color first,<br><em>then order.</em>">先看色，<br><em>再下单。</em></h2>
         <p data-en="Color and thickness are hard to judge from a picture; hold a sample, lay it on the floor and you will know. Tell us the color family and the application &mdash; Longshuo posts free samples to you. Talk quantity and price once you are happy with the color.">颜色和厚度，图片看不准，拿到手里铺在地上最清楚。告诉我们想要的色系与场地用途，龙硕免费寄样上门，满意再谈数量与价格。</p>
         <ul class="sample-steps">
@@ -930,7 +994,7 @@
   <section class="pad" id="contact">
     <div class="wrap contact-grid">
       <div class="reveal">
-        <p class="eyebrow">08 ／ CONTACT</p>
+        <p class="eyebrow">09 ／ CONTACT</p>
         <h2 data-en="Tell us about your site,<br>we will match an order">说说你的场地，<br>我们帮你配一单</h2>
         <p class="desc" data-en="Wholesale, project and retail orders are all welcome. Calling or adding WeChat? Mention the application, approximate area and the color or product you have in mind &mdash; the more we know, the faster the matching and quote.">批发、工程、零售都接。来电或加微信时，告知「场地用途 + 大概面积 + 想要的色系或品类」，能更快给出配货建议与报价。</p>
         <ul class="contact-list">
@@ -1011,6 +1075,7 @@
           <h4 data-en="Company">了解龙硕</h4>
           <ul>
             <li><a href="#about" data-en="About us">关于我们</a></li>
+            <li><a href="#factory" data-en="Factory &amp; production">工厂与生产</a></li>
             <li><a href="#custom" data-en="Custom service">定制服务</a></li>
             <li><a href="#scenes" data-en="Applications">应用场景</a></li>
             <li><a href="#cases" data-en="Site references">实景案例</a></li>
