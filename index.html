@@ -1172,12 +1172,6 @@
       _subject: '龙硕官网询价｜' + name.value.trim() + '｜' + need.value,
       _template: 'table', _captcha: 'false', _honey: ''
     };
-    if (emailVal) {
-      payload.email = emailVal;
-      payload._autoresponse = isEn
-        ? 'Thank you for your inquiry to Shandong Longshuo International Trade Co., Ltd. We have received your request and will reply within one working day. For anything urgent, call or WhatsApp +86 199 6397 9388.'
-        : '感谢您向山东龙硕国际贸易有限公司询价，我们已收到您的需求，将在一个工作日内回复。急事请致电或 WhatsApp：+86 199 6397 9388。';
-    }
     window.wlI18nNote('sending');
     if (formBtn) formBtn.disabled = true;
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
