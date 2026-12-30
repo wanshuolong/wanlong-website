@@ -480,6 +480,66 @@
     .fg-row figure{height:auto;aspect-ratio:4/3}
     .fg-row .fg-ship{aspect-ratio:16/9}
   }
+
+  /* ============ 检测报告 ============ */
+  .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cert-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 26px 22px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .cert-card::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--accent),#d9b28e)}
+  .cert-top{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
+  .cert-no{letter-spacing:.02em;font-weight:600;font-family:var(--num);color:#8b8f8c;white-space:nowrap}
+  .cert-big{font-family:var(--serif);font-size:50px;line-height:1.05;font-weight:700;color:var(--accent);margin-top:16px}
+  .cert-big small{font-family:var(--sans);font-size:15px;font-weight:700;margin-left:5px}
+  .cert-big.txt{font-family:var(--sans);font-size:38px;font-weight:800;letter-spacing:.02em}
+  html[lang="en"] .cert-big.txt{font-family:var(--serif);font-size:32px;letter-spacing:0}
+  .cert-card h3{font-family:var(--serif);font-size:20px;font-weight:700;margin-top:6px}
+  html[lang="en"] .cert-card h3{letter-spacing:0}
+  .cert-card ul{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line-2);display:grid;gap:8px}
+  .cert-card li{font-size:12.5px;line-height:1.8;color:var(--ink-2);padding-left:12px;position:relative}
+  .cert-card li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+  .cert-card li b{color:var(--ink)}
+  .cert-foot{margin-top:auto;padding-top:14px;font-size:11px;color:#8b8f8c;line-height:1.7;letter-spacing:.02em;font-family:var(--num)}
+  .cert-docs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+  .cert-doc{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:8px 8px 10px;cursor:zoom-in;transition:border-color .2s,box-shadow .2s;margin:0}
+  .cert-doc:hover{border-color:var(--ink);box-shadow:0 18px 30px -24px rgba(23,26,27,.5)}
+  .cert-doc img{width:100%;height:auto;display:block;border:1px solid #eceae3;border-radius:8px}
+  .cert-doc figcaption{margin-top:8px;font-size:11px;line-height:1.55;color:var(--muted);text-align:center}
+  .cert-doc figcaption b{display:block;font-size:12px;color:var(--ink);font-weight:700}
+  .cert-doc figcaption span{display:block;font-family:var(--num);letter-spacing:.02em}
+  .cert-note{margin-top:16px;font-size:12px;color:var(--muted);line-height:1.8;text-align:center}
+  @media (max-width:980px){.cert-grid{grid-template-columns:1fr;gap:12px}.cert-docs{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:640px){.cert-docs{grid-template-columns:repeat(2,1fr)}.cert-big{font-size:42px}.cert-big.txt{font-size:32px}html[lang="en"] .cert-big.txt{font-size:28px}}
+
+  /* ============ 算量报价助手 ============ */
+  .calc{display:grid;grid-template-columns:1.02fr .98fr;border:1px solid var(--line);background:var(--white);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 34px 60px -52px rgba(23,26,27,.45)}
+  .calc-form{padding:32px 34px;display:grid;gap:15px;align-content:start}
+  .calc-row{display:flex;flex-direction:column;gap:7px}
+  .calc-row label{font-size:13px;font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+  .calc-row label span{color:var(--muted);font-weight:500}
+  .calc-row input,.calc-row select{height:46px;border:1px solid var(--line-2);background:#fbfaf7;padding:0 13px;font-size:15px;color:var(--ink);border-radius:10px;width:100%;font-family:inherit}
+  .calc-row input:focus,.calc-row select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(169,85,60,.1)}
+  .calc-row input[readonly]{background:var(--accent-soft);color:var(--accent);font-weight:700}
+  .calc-lw{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .calc-hint{font-size:12.5px;color:var(--muted);margin-top:-9px}
+  .calc-hint button{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;text-decoration:underline;padding:0;font-family:inherit;font-size:12.5px}
+  .calc-out{background:var(--ink);color:#fff;padding:32px 34px;display:flex;flex-direction:column;min-width:0}
+  .calc-out-tag{font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.5);font-weight:600}
+  .calc-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+  .calc-res div{border-top:1px solid rgba(255,255,255,.2);padding-top:12px;min-width:0}
+  .calc-res b{font-family:var(--serif);font-size:38px;line-height:1.1;color:#fff;display:block}
+  .calc-res small{display:block;margin-top:6px;font-size:11.5px;color:rgba(255,255,255,.65);line-height:1.5}
+  .calc-sum{margin-top:16px;font-size:13px;color:rgba(255,255,255,.84);line-height:1.8}
+  .calc-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .calc-acts .btn{height:46px;padding:0 22px;font-size:13.5px}
+  .calc-acts .btn-clay:hover{background:#934531}
+  .calc-note{margin-top:auto;padding-top:18px;font-size:11.5px;color:rgba(255,255,255,.55);line-height:1.75}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}.calc-form{padding:22px 18px}.calc-out{padding:24px 18px}.calc-res b{font-size:30px}}
+
+  /* ============ 地图导航 ============ */
+  .map-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+  .contact-list .map-acts a,.map-acts a{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border:1px solid var(--line-2);border-radius:999px;font-family:var(--sans);font-size:12px;font-weight:600;color:var(--ink);letter-spacing:0;line-height:1;transition:all .2s;white-space:nowrap}
+  .contact-list .map-acts a:hover,.map-acts a:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+  .contact-list .map-acts a svg,.map-acts svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}
+  .contact-list li>div{min-width:0}
 </style>
 <link rel="canonical" href="https://longshuotrade.com/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -708,12 +768,80 @@
     </div>
   </section>
 
+  <!-- 检测报告 -->
+  <section class="pad" id="reports">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">04 ／ TEST REPORTS</p>
+          <h2 data-en="Wear, fire and emissions &mdash;<br>tested and on file">耐磨、阻燃、甲醛，<br>检测报告逐项可查</h2>
+        </div>
+        <p class="side" data-en="Tested by China National Building Material Test Centre (CTC) and Jingli&rsquo;an: 2025 reports for our 2.0mm dense commercial roll and 2.0mm homogeneous roll &mdash; report numbers published for verification.">国家建筑材料测试中心（国检集团 CTC）与京立安检测实测：2025 年送检的 2.0mm 密实卷材、2.0mm 同质透心卷材，核心指标全部合格，报告编号公开可核对。</p>
+      </div>
+      <div class="cert-grid reveal">
+        <article class="cert-card">
+          <div class="cert-top"><span>WEAR &middot; PHYSICAL</span><span class="cert-no">J258048911143BR</span></div>
+          <div class="cert-big" data-en="Class P">P<small>级</small></div>
+          <h3 data-en="Wear resistance &amp; physical">耐磨 · 物理性能</h3>
+          <ul>
+            <li data-en="&lt;b&gt;Homogeneous 2.0mm&lt;/b&gt;: wear resistance Class P, volume loss 2.8 cm&sup3; (requirement 2.0&ndash;4.0) &mdash; GB/T 11982.2-2015"><b>同质透心 2.0mm</b>：耐磨等级 P 级，体积损失 2.8 cm³（标准 2.0–4.0）｜GB/T 11982.2-2015</li>
+            <li data-en="&lt;b&gt;Dense commercial 2.0mm&lt;/b&gt;: all 9 physical tests passed &mdash; residual indentation 0.01mm (&le;0.10), welding strength 470N/50mm (&ge;240), castor chair test no damage, curl 0mm"><b>商用密实 2.0mm</b>：9 项物理性能全部符合——残留凹陷 0.01mm（≤0.10）、焊接强度 470N/50mm（≥240）、椅子脚轮试验无破坏、加热翘曲 0mm</li>
+          </ul>
+          <div class="cert-foot">GB/T 11982.2-2015 ／ GB/T 11982.1-2015</div>
+        </article>
+        <article class="cert-card">
+          <div class="cert-top"><span>FIRE RETARDANCY</span><span class="cert-no">WT2025B03A01255</span></div>
+          <div class="cert-big" data-en="Class B1">B1<small>级</small></div>
+          <h3 data-en="Fire retardancy &middot; GB 8624">防火阻燃 · GB 8624</h3>
+          <ul>
+            <li data-en="Reaction to fire: &lt;b&gt;Class B1 (C-s1, t0) flame-retardant product&lt;/b&gt; &mdash; GB 8624-2012">燃烧性能 <b>B1（C-s1, t0）级难燃材料（制品）</b>｜GB 8624-2012</li>
+            <li data-en="Critical radiant flux 6.8 kW/m&sup2; (&ge;4.5) &middot; 20s flame tip &lt;150mm &middot; smoke 250 %&middot;min (&le;750) &middot; smoke toxicity ZA1">临界热辐射通量 6.8 kW/m²（≥4.5）· 20s 焰尖高度 &lt;150mm · 产烟量 250 %·min（≤750）· 产烟毒性 ZA1 级</li>
+          </ul>
+          <div class="cert-foot" data-en="China National Building Material Test Centre &middot; 2025-11-17">检验机构：国家建筑材料测试中心 · 2025-11-17</div>
+        </article>
+        <article class="cert-card">
+          <div class="cert-top"><span>FORMALDEHYDE &middot; VOC</span><span class="cert-no">WT2025B01A05280</span></div>
+          <div class="cert-big txt" data-en="Not detected">未检出</div>
+          <h3 data-en="Formaldehyde &amp; VOCs">甲醛 · 有害物质</h3>
+          <ul>
+            <li data-en="&lt;b&gt;Formaldehyde emission: not detected&lt;/b&gt; (&lt;0.0018 mg/m&sup3;) &mdash; ISO 16000-9:2006"><b>甲醛释放量 未检出</b>（&lt;0.0018 mg/m³）｜ISO 16000-9:2006</li>
+            <li data-en="Vinyl chloride monomer not detected (&lt;0.1 mg/kg) &middot; volatile matter 17.5 g/m&sup2; (&le;40) &middot; soluble lead 0.8 / cadmium 6.2 mg/m&sup2; (&le;20) &mdash; GB 18586-2001">氯乙烯单体 未检出（&lt;0.1 mg/kg）· 挥发物 17.5 g/m²（≤40）· 可溶性铅 0.8 / 镉 6.2 mg/m²（≤20）｜GB 18586-2001</li>
+          </ul>
+          <div class="cert-foot" data-en="China National Building Material Test Centre &middot; 2025 sample">检测机构：国家建筑材料测试中心 · 2025 年送检</div>
+        </article>
+      </div>
+      <div class="cert-docs reveal d1">
+        <figure class="cert-doc" data-cap="Homogeneous 2.0mm test report &middot; wear Class P / fire B1 (J258048911143BR)">
+          <img loading="lazy" decoding="async" src="assets/cert-wear.webp" alt="同质透心 2.0mm 检测报告第 3 页：耐磨等级 P 级、燃烧性能 B1" data-en-alt="Homogeneous 2.0mm test report page 3: wear Class P, fire B1" width="630" height="900">
+          <figcaption><b data-en="Homogeneous &middot; wear P">同透 · 耐磨 P 级</b><span>J258048911143BR</span></figcaption>
+        </figure>
+        <figure class="cert-doc" data-cap="Dense 2.0mm fire test report &middot; Class B1 (C-s1, t0) (WT2025B03A01255)">
+          <img loading="lazy" decoding="async" src="assets/cert-fire.webp" alt="密实 2.0mm 阻燃检测报告首页：GB 8624-2012 B1 级" data-en-alt="Dense 2.0mm fire test report cover: GB 8624-2012 Class B1" width="663" height="900">
+          <figcaption><b data-en="Fire Class B1">阻燃 B1 级</b><span>WT2025B03A01255</span></figcaption>
+        </figure>
+        <figure class="cert-doc" data-cap="Dense 2.0mm formaldehyde test report &middot; not detected &lt;0.0018 mg/m&sup3; (WT2025B01A05280)">
+          <img loading="lazy" decoding="async" src="assets/cert-form.webp" alt="密实 2.0mm 甲醛检测报告结果页：甲醛释放量未检出" data-en-alt="Dense 2.0mm formaldehyde test report result: not detected" width="663" height="900">
+          <figcaption><b data-en="Formaldehyde N.D.">甲醛未检出</b><span>WT2025B01A05280</span></figcaption>
+        </figure>
+        <figure class="cert-doc" data-cap="Dense 2.0mm hazardous substances test report &middot; vinyl chloride N.D. (WT2025B01A05279)">
+          <img loading="lazy" decoding="async" src="assets/cert-harm.webp" alt="密实 2.0mm 有害物质检测报告结果页" data-en-alt="Dense 2.0mm hazardous substances test report result page" width="663" height="900">
+          <figcaption><b data-en="VOCs &amp; heavy metals passed">有害物质达标</b><span>WT2025B01A05279</span></figcaption>
+        </figure>
+        <figure class="cert-doc" data-cap="Dense 2.0mm physical performance test report &middot; 9 tests passed (WT2025B03A01254)">
+          <img loading="lazy" decoding="async" src="assets/cert-phys.webp" alt="密实 2.0mm 物理性能检测报告结果页：9 项全部符合" data-en-alt="Dense 2.0mm physical performance test report: 9 tests passed" width="663" height="900">
+          <figcaption><b data-en="9 physical tests">物理性能 9 项</b><span>WT2025B03A01254</span></figcaption>
+        </figure>
+      </div>
+      <p class="cert-note reveal d1" data-en="Click any report page to enlarge. Samples: 2.0mm dense commercial roll and 2.0mm homogeneous roll submitted in September 2025; reports vary slightly by thickness and range &mdash; full PDF copies are available on request via WhatsApp +86 199 6397 9388.">点击任一报告页可放大查看。检测样品为 2025 年 9 月送检的 2.0mm 密实卷材与同质透心卷材；不同厚度 / 品类报告略有差异，完整电子版可联系 WhatsApp +86 199 6397 9388 索取。</p>
+    </div>
+  </section>
+
   <!-- 产品系列 -->
   <section class="pad" id="products">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">04 ／ PRODUCTS</p>
+          <p class="eyebrow">05 ／ PRODUCTS</p>
           <h2 data-en="Seven core categories<br>for commercial &amp; sports spaces">七大主营品类<br>覆盖商用与运动场景</h2>
         </div>
         <p class="side" data-en="Main materials, accessories, colors and specs, all in one place. <a href=&quot;#custom&quot;>See custom options &rarr;</a>">主材、辅材、花色、规格一次说清。<a href="#custom">还能按需定制 →</a></p>
@@ -821,7 +949,7 @@
     <div class="wrap">
       <div class="custom-grid">
         <div class="reveal">
-          <p class="eyebrow">05 ／ CUSTOM</p>
+          <p class="eyebrow">06 ／ CUSTOM</p>
           <h2 data-en="Custom products,<br>made for your site">可定制产品，<br>按你的场地来</h2>
           <p class="lead" data-en="Beyond stock items, Longshuo takes made-to-sample and made-to-drawing orders: color, size, thickness and packaging are all open to discussion. Tell us the application and quantity &mdash; we will come back with a proposal, a color card and a lead time.">现货之外，龙硕也承接来图来样定制：花色、规格、厚度、包装都能谈。说清用途与数量，我们给方案、给色卡、给交期。</p>
           <ul class="custom-tags">
@@ -872,7 +1000,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">06 ／ SCENARIOS</p>
+          <p class="eyebrow">07 ／ SCENARIOS</p>
           <h2 data-en="Wherever it goes, it fits">铺到哪儿，都配得上</h2>
         </div>
         <p class="side" data-en="Not sure which to choose? Send us the application and area &mdash; we will match the goods to your scenario and budget.">不确定选哪一款？把场地用途和面积发过来，按场景与预算帮你配货。</p>
@@ -939,7 +1067,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">07 ／ SITE REFERENCES</p>
+          <p class="eyebrow">08 ／ SITE REFERENCES</p>
           <h2 data-en="Floors we have laid,<br><em>on real sites</em>">实景案例，<br>铺出来的效果</h2>
         </div>
         <p class="side" data-en="Real installations in kindergartens, schools, hospitals and libraries &mdash; laid in one piece, the way we recommend. For reference only.">幼儿园、学校、医院、图书馆等场地的整张铺贴实景，供选材参考，实际效果以现场与批次为准。</p>
@@ -969,7 +1097,7 @@
   <section class="sample" id="sample">
     <div class="wrap sample-in">
       <div class="reveal">
-        <p class="eyebrow">08 ／ FREE SAMPLE</p>
+        <p class="eyebrow">09 ／ FREE SAMPLE</p>
         <h2 data-en="See the color first,<br><em>then order.</em>">先看色，<br><em>再下单。</em></h2>
         <p data-en="Color and thickness are hard to judge from a picture; hold a sample, lay it on the floor and you will know. Tell us the color family and the application &mdash; Longshuo posts free samples to you. Talk quantity and price once you are happy with the color.">颜色和厚度，图片看不准，拿到手里铺在地上最清楚。告诉我们想要的色系与场地用途，龙硕免费寄样上门，满意再谈数量与价格。</p>
         <ul class="sample-steps">
@@ -991,10 +1119,85 @@
   </section>
 
   <!-- 联系我们 -->
+  <!-- 算量报价助手 -->
+  <section class="pad" id="calculator">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">09 ／ AREA &amp; QUOTE HELPER</p>
+          <h2 data-en="Work out the rolls<br>you need in 30 seconds">算量报价助手，<br>30 秒算出用量</h2>
+        </div>
+        <p class="side" data-en="Enter the area and roll width to estimate how many rolls and how much adhesive you need. Send the result straight into the inquiry form and we will quote against today&rsquo;s stock and colours.">填面积、选卷宽，30 秒估算要订多少卷、多少胶；结果可一键带进询价单，我们按当日现货与花色报价。</p>
+      </div>
+      <div class="calc reveal" id="calc">
+        <div class="calc-form">
+          <div class="calc-row">
+            <label for="calc-area" data-en="Site area (m&sup2;)">场地面积 <span data-en="(m&sup2;)">（㎡）</span></label>
+            <input id="calc-area" type="number" min="1" step="1" value="300" inputmode="decimal">
+          </div>
+          <div class="calc-hint"><span data-en="Not sure of the area?">不知道面积？</span> <button type="button" id="calc-toggle" data-en="Use length &times; width">按 长 × 宽 来算</button></div>
+          <div class="calc-lw" id="calc-lw" hidden>
+            <div class="calc-row"><label for="calc-len" data-en="Length (m)">长（m）</label><input id="calc-len" type="number" min="0.1" step="0.1" value="20" inputmode="decimal"></div>
+            <div class="calc-row"><label for="calc-wid" data-en="Width (m)">宽（m）</label><input id="calc-wid" type="number" min="0.1" step="0.1" value="15" inputmode="decimal"></div>
+          </div>
+          <div class="calc-row">
+            <label for="calc-cat" data-en="Product type">品类</label>
+            <select id="calc-cat">
+              <option value="0" data-en="Vinyl flooring (dense / foam roll)">塑胶地板（密实 / 发泡卷材）</option>
+              <option value="3" data-en="Homogeneous vinyl roll">同质透心卷材</option>
+              <option value="2" data-en="Sports &amp; dance flooring">运动舞蹈地胶</option>
+              <option value="1" data-en="Linoleum">地板革</option>
+            </select>
+          </div>
+          <div class="calc-row">
+            <label for="calc-width" data-en="Roll width">卷材宽度</label>
+            <select id="calc-width">
+              <option value="1.8">1.8 m</option>
+              <option value="2" selected data-en="2.0 m (standard)">2.0 m（常规）</option>
+              <option value="2.5">2.5 m</option>
+              <option value="3">3.0 m</option>
+              <option value="3.3">3.3 m</option>
+              <option value="3.7">3.7 m</option>
+            </select>
+          </div>
+          <div class="calc-row">
+            <label for="calc-loss" data-en="Wastage">损耗率</label>
+            <select id="calc-loss">
+              <option value="5" data-en="5% (regular square site)">5%（常规方正场地）</option>
+              <option value="8" selected data-en="8% (columns / doorways / corners)">8%（有柱 / 门洞 / 拐角）</option>
+              <option value="10" data-en="10% (odd shapes / multiple rooms)">10%（异形 / 多房间）</option>
+            </select>
+          </div>
+          <div class="calc-row">
+            <label for="calc-glue" data-en="Adhesive application">胶水施工方式</label>
+            <select id="calc-glue">
+              <option value="0.4" selected data-en="Full spread (about 0.4 kg/m&sup2;)">满刮胶（约 0.4kg/㎡）</option>
+              <option value="0.25" data-en="Spot glue (about 0.25 kg/m&sup2;)">局部点刮（约 0.25kg/㎡）</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-out">
+          <span class="calc-out-tag" data-en="ESTIMATE &middot; BASED ON 20 m ROLLS">估算结果 · 按 20m / 卷</span>
+          <div class="calc-res">
+            <div><b id="calc-r-area">324</b><small data-en="Area to order (m&sup2;)">建议采购面积（㎡）</small></div>
+            <div><b id="calc-r-rolls">9</b><small data-en="Rolls needed">预计需要卷数（卷）</small></div>
+            <div><b id="calc-r-glue">120</b><small data-en="Adhesive needed (kg)">胶水约需（kg）</small></div>
+          </div>
+          <p class="calc-sum" id="calc-sum"></p>
+          <div class="calc-acts">
+            <button type="button" class="btn btn-clay" id="calc-quote" data-en="Send to inquiry for a quote &rarr;">带入询价单，获取报价 →</button>
+            <a class="btn btn-line-light" id="calc-wa" href="https://wa.me/8619963979388" target="_blank" rel="noopener">WhatsApp 发送估算</a>
+          </div>
+          <p class="calc-note" data-en="* Estimated on standard 20 m rolls; final quantity depends on laying layout, stock roll lengths and colour. Welding rod and levelling compound are calculated separately. Wholesale price is quoted per order.">* 按 20m 标准卷长估算，实际以排版拼裁、现货卷长与花色为准；焊线、自流平用量按现场另计。批发价按数量与花色一单一议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="pad" id="contact">
     <div class="wrap contact-grid">
       <div class="reveal">
-        <p class="eyebrow">09 ／ CONTACT</p>
+        <p class="eyebrow">10 ／ CONTACT</p>
         <h2 data-en="Tell us about your site,<br>we will match an order">说说你的场地，<br>我们帮你配一单</h2>
         <p class="desc" data-en="Wholesale, project and retail orders are all welcome. Calling or adding WeChat? Mention the application, approximate area and the color or product you have in mind &mdash; the more we know, the faster the matching and quote.">批发、工程、零售都接。来电或加微信时，告知「场地用途 + 大概面积 + 想要的色系或品类」，能更快给出配货建议与报价。</p>
         <ul class="contact-list">
@@ -1002,7 +1205,14 @@
           <li><span data-en="Phone">联系电话</span><b><a href="tel:+8619963979388">+86 199 6397 9388</a></b></li>
           <li><span data-en="WhatsApp / Email">WhatsApp / 邮箱</span><b><a href="https://wa.me/8619963979388?text=Hello%2C%20I%27m%20interested%20in%20your%20flooring.%20Please%20send%20your%20catalogue%20and%20price%20list." target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:17660582228@163.com">17660582228@163.com</a></b></li>
           <li><span data-en="WeChat">微信</span><b data-en="Same number. Please note &ldquo;Flooring&rdquo; when adding.">同手机号，加时请备注「地板」</b></li>
-          <li><span data-en="Address">地址</span><b data-en="Wanshuolong PVC Flooring National Operations Center, Linyi High-tech Industrial Development Zone, Lanshan District, Linyi, Shandong">山东省临沂市兰山区临沂高新技术产业开发区万硕龙塑胶地板全国运营中心</b></li>
+          <li><span data-en="Address">地址</span><div>
+            <b data-en="Wanshuolong PVC Flooring National Operations Center, Linyi High-tech Industrial Development Zone, Lanshan District, Linyi, Shandong">山东省临沂市兰山区临沂高新技术产业开发区万硕龙塑胶地板全国运营中心</b>
+            <div class="map-acts">
+              <a href="https://uri.amap.com/search?keyword=%E4%B8%87%E7%A1%95%E9%BE%99%E5%A1%91%E8%83%B6%E5%9C%B0%E6%9D%BF%E5%85%A8%E5%9B%BD%E8%BF%90%E8%90%A5%E4%B8%AD%E5%BF%83&amp;city=%E4%B8%B4%E6%B2%82" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Amap">高德地图</span></a>
+              <a href="https://map.baidu.com/search/%E4%B8%87%E7%A1%95%E9%BE%99%E5%A1%91%E8%83%B6%E5%9C%B0%E6%9D%BF%E5%85%A8%E5%9B%BD%E8%BF%90%E8%90%A5%E4%B8%AD%E5%BF%83" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Baidu Maps">百度地图</span></a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Wanshuolong+PVC+Flooring+National+Operations+Center%2C+Linyi%2C+Shandong%2C+China" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Google Maps">Google 地图</span></a>
+            </div>
+          </div></li>
           <li><span data-en="Hours">营业时间</span><b data-en="Mon&ndash;Sun, 08:00&ndash;19:00">周一至周日 08:00–19:00</b></li>
         </ul>
       </div>
@@ -1076,6 +1286,8 @@
           <ul>
             <li><a href="#about" data-en="About us">关于我们</a></li>
             <li><a href="#factory" data-en="Factory &amp; production">工厂与生产</a></li>
+            <li><a href="#reports" data-en="Test reports">检测报告</a></li>
+            <li><a href="#calculator" data-en="Area &amp; quote helper">算量报价</a></li>
             <li><a href="#custom" data-en="Custom service">定制服务</a></li>
             <li><a href="#scenes" data-en="Applications">应用场景</a></li>
             <li><a href="#cases" data-en="Site references">实景案例</a></li>
@@ -1356,9 +1568,81 @@
         lbCap.textContent = card.querySelector('h3').textContent;
         lb.hidden = false; return;
       }
+      var zoom = e.target.closest ? e.target.closest('.cert-doc') : null;
+      if (zoom) {
+        var zi = zoom.querySelector('img'), cap = zoom.getAttribute('data-cap');
+        if (document.documentElement.lang === 'en') {
+          lbCap.textContent = cap || '';
+        } else {
+          var zh = zoom.querySelector('figcaption b'); var zs = zoom.querySelector('figcaption span');
+          lbCap.textContent = zh ? (zh.getAttribute('data-zh') || zh.textContent) + (zs ? ' ' + zs.textContent : '') : (cap || '');
+        }
+        lbImg.src = (zi && zi.getAttribute('data-full')) || ((zi && zi.getAttribute('src')) || '').replace(/\.webp$/, '.jpg');
+        lbImg.alt = (zi && zi.alt) || '';
+        lb.hidden = false; e.preventDefault(); return;
+      }
       if (!lb.hidden && (e.target === lb || (e.target.closest && e.target.closest('.lb-x')))) { close(); e.preventDefault(); }
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) close(); });
+  })();
+  // 算量报价助手
+  (function () {
+    var area = document.getElementById('calc-area'), len = document.getElementById('calc-len'), wid = document.getElementById('calc-wid');
+    if (!area || !len || !wid) return;
+    var width = document.getElementById('calc-width'), loss = document.getElementById('calc-loss'), glue = document.getElementById('calc-glue'), cat = document.getElementById('calc-cat');
+    var lw = document.getElementById('calc-lw'), toggle = document.getElementById('calc-toggle');
+    var rArea = document.getElementById('calc-r-area'), rRolls = document.getElementById('calc-r-rolls'), rGlue = document.getElementById('calc-r-glue'), sum = document.getElementById('calc-sum');
+    var btn = document.getElementById('calc-quote'), wa = document.getElementById('calc-wa');
+    var useLW = false, last = null;
+    function isEn() { return document.documentElement.lang === 'en'; }
+    function calc() {
+      var a = useLW ? (parseFloat(len.value) || 0) * (parseFloat(wid.value) || 0) : (parseFloat(area.value) || 0);
+      if (useLW) area.value = Math.round(a * 10) / 10;
+      if (a <= 0) a = 0;
+      var w = parseFloat(width.value) || 2, ls = parseFloat(loss.value) || 0, gr = parseFloat(glue.value) || 0.4;
+      var buy = Math.ceil(a * (1 + ls / 100));
+      var rolls = a > 0 ? Math.max(1, Math.ceil(buy / (w * 20))) : 0;
+      var glueKg = Math.ceil(a * gr);
+      rArea.textContent = buy; rRolls.textContent = rolls; rGlue.textContent = glueKg;
+      var aTxt = Math.round(a * 10) / 10;
+      var en = isEn();
+      var txt = en
+        ? 'Area ' + aTxt + ' m² · ' + w + ' m wide · ' + ls + '% wastage → order ' + buy + ' m², about ' + rolls + ' roll(s), adhesive about ' + glueKg + ' kg'
+        : '面积 ' + aTxt + '㎡ · ' + w + 'm 宽 · 损耗 ' + ls + '% → 建议采购 ' + buy + '㎡，预计 ' + rolls + ' 卷，胶水约 ' + glueKg + 'kg';
+      sum.textContent = txt;
+      toggle.textContent = en ? (useLW ? 'Back to direct area input' : 'Use length × width') : (useLW ? '改回直接填面积' : '按 长 × 宽 来算');
+      if (wa) {
+        var waTxt = en
+          ? 'Hello, I used your flooring calculator. ' + txt + '. Please quote.'
+          : '你好，我用官网算量工具估算了一下：' + txt + '，请帮我报个价。';
+        wa.href = 'https://wa.me/8619963979388?text=' + encodeURIComponent(waTxt);
+      }
+      last = { area: aTxt, w: w, ls: ls, buy: buy, rolls: rolls, glueKg: glueKg, en: en };
+    }
+    toggle.addEventListener('click', function () {
+      useLW = !useLW; lw.hidden = !useLW; area.readOnly = useLW; calc();
+    });
+    [area, len, wid, width, loss, glue, cat].forEach(function (el) {
+      el.addEventListener('input', calc); el.addEventListener('change', calc);
+    });
+    var langBtn = document.getElementById('langBtn');
+    if (langBtn) langBtn.addEventListener('click', function () { setTimeout(calc, 0); });
+    btn.addEventListener('click', function () {
+      calc();
+      if (!last) return;
+      var need = document.getElementById('f-need'), msg = document.getElementById('f-msg');
+      if (cat.value && need && +cat.value < need.options.length) need.selectedIndex = +cat.value;
+      var line = last.en
+        ? 'Calculation: area ' + last.area + ' m², roll width ' + last.w + ' m, wastage ' + last.ls + '% → order ' + last.buy + ' m², about ' + last.rolls + ' roll(s) (20 m rolls), adhesive about ' + last.glueKg + ' kg.'
+        : '算量结果：面积 ' + last.area + '㎡，卷宽 ' + last.w + 'm，损耗 ' + last.ls + '%，建议采购 ' + last.buy + '㎡，预计 ' + last.rolls + ' 卷（按 20m/卷），胶水约 ' + last.glueKg + 'kg。';
+      if (msg) {
+        var rest = msg.value.replace(/^(算量结果：|Calculation: )[^\n]*\n?/, '');
+        msg.value = line + (rest ? '\n' + rest : '');
+      }
+      location.hash = '#contact';
+      setTimeout(function () { var n = document.getElementById('f-name'); if (n) n.focus({ preventScroll: true }); }, 650);
+    });
+    calc();
   })();
 </script>
 </body>
